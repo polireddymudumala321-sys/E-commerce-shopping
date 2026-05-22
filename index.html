@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini E-Commerce</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; color:#333;}
+    header {background:#2d87f0; color:white; padding:1rem; text-align:center; font-size:1.5rem;}
+    nav {background:#1f63b7; display:flex; justify-content:center; padding:0.7rem;}
+    nav a {color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+    nav a:hover {text-decoration:underline;}
+    .container {padding:2rem;}
+    .products {display:grid; grid-template-columns:repeat(auto-fill, minmax(200px,1fr)); gap:1.5rem;}
+    .product {background:white; padding:1rem; border-radius:8px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+    .product img {width:100%; height:150px; object-fit:contain; margin-bottom:10px;}
+    .product button {background:#2d87f0; border:none; color:white; padding:8px 12px; cursor:pointer; border-radius:4px;}
+    .product button:hover {background:#1f63b7;}
+    footer {background:#2d87f0; color:white; text-align:center; padding:1rem; margin-top:2rem;}
+  </style>
+</head>
+<body>
+
+  <header>🛒 Mini E-Commerce Platform</header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+  </nav>
+
+  <div class="container">
+    <h2>Featured Products</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://m.media-amazon.com/images/I/71yzJoE7WlL._AC_UY218_.jpg" alt="iPhone">
+        <h3>Apple iPhone 14</h3>
+        <p>₹79,999</p>
+        <button onclick="addToCart('Apple iPhone 14', 79999)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://m.media-amazon.com/images/I/61JqIG94ckL._AC_UL320_.jpg" alt="Nike Shoes">
+        <h3>Nike Air Sneakers</h3>
+        <p>₹4,999</p>
+        <button onclick="addToCart('Nike Air Sneakers', 4999)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://m.media-amazon.com/images/I/61Ffxmbp+UL._AC_UL320_.jpg" alt="Sony Headphones">
+        <h3>Sony WH-1000XM4</h3>
+        <p>₹19,999</p>
+        <button onclick="addToCart('Sony Headphones', 19999)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_UY218_.jpg" alt="Camera">
+        <h3>Canon EOS 1500D</h3>
+        <p>₹34,999</p>
+        <button onclick="addToCart('Canon EOS 1500D', 34999)">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Mini E-Commerce | All rights reserved
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
